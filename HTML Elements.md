@@ -190,7 +190,7 @@ includes [HTMLHyperlinkElementUtils](#HTMLHyperlinkElementUtils)
 | -------- | ------ | ----- |
 | dateTime | ✔     |       |
 
-## HTMLTimeElement
+## HTMLTitleElement
 
 | Feature | Status | Notes |
 | ------- | ------ | ----- |
