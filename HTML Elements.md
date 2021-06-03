@@ -23,7 +23,7 @@ Most global attributes and legacy attributes are not supported. So you won't be 
 - [HTMLTableSectionElement](#htmltablesectionelement)
 - [HTMLTemplateElement](#htmltemplateelement)
 - [HTMLTimeElement](#htmltimeelement)
-- [HTMLTimeElement](#htmltimeelement)
+- [HTMLTitleElement](#htmltitleelement)
 - [HTMLHyperlinkElementUtils](#htmlhyperlinkelementutils)
 
 <!-- /TOC -->
