@@ -259,8 +259,8 @@ extends [Node](#Node)
 
 ## CharacterData
 
-Note: All text is UTF-8, which means that any offsets should be specified as in UTF-8 code points, rather than
-UTF-16 code uinits.
+Note: All text is UTF-8, which means that any offsets should be specified in UTF-8 code points, rather than
+UTF-16 code units.
 
 extends [Node](#Node)
 
