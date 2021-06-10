@@ -65,14 +65,14 @@ includes [HTMLHyperlinkElementUtils](#HTMLHyperlinkElementUtils)
 | accessKeyLabel    | ❌     |                         |
 | autocapitalize    | ❌     |                         |
 | autofocus         | ❌     |                         |
-| contentEditable   | ✔     | Implemented, but broken |
+| contentEditable   | ✔     |                         |
 | dataset           | ✔     |                         |
 | dir               | ✔     |                         |
 | draggable         | ✔     |                         |
 | enterKeyHint      | ❌     |                         |
 | hidden            | ✔     |                         |
 | inputMode         | ❌     |                         |
-| isContentEditable | ✔     | Implemented, but broken |
+| isContentEditable | ✔     |                         |
 | spellcheck        | ✔     | Implemented, but broken |
 | tabIndex          | ✔     | Implemented, but broken |
 | lang              | ✔     |                         |
