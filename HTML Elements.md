@@ -79,7 +79,7 @@ includes [HTMLHyperlinkElementUtils](#HTMLHyperlinkElementUtils)
 | innerText         | ❌     |                         |
 | outerText         | ❌     |                         |
 | nonce             | ❌     |                         |
-| translate         | ✔     | Implemented, but broken |
+| translate         | ✔     |                         |
 | click()           | ❌     |                         |
 | focus()           | ❌     |                         |
 | blur()            | ❌     |                         |
