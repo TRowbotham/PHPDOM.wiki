@@ -66,7 +66,7 @@ includes [HTMLHyperlinkElementUtils](#HTMLHyperlinkElementUtils)
 | autocapitalize    | ❌     |                         |
 | autofocus         | ❌     |                         |
 | contentEditable   | ✔     | Implemented, but broken |
-| dataset           | ❌     |                         |
+| dataset           | ✔     |                         |
 | dir               | ✔     |                         |
 | draggable         | ✔     |                         |
 | enterKeyHint      | ❌     |                         |
